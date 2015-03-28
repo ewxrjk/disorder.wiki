@@ -13,10 +13,6 @@ NB that I've not had any resources to spare for this project for a long time.
 ## Sometime
 * Improved user management window
 * Documentation for user management window
-* MetadataSupport
+* [Metadata Support](https://github.com/ewxrjk/disorder/wiki/Metadata-Support)
 * Issue 50 - Jumpy volume slider
 * Other issues TBD
-
-## Might Never Happen
-
-TrackDatabaseRedesign
